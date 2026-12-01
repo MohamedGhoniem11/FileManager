@@ -1,5 +1,5 @@
 # Runtime + test deps (pinned to versions verified on Python 3.12 CI / 3.14 local)
-watchdog==6.0.0
+watchdog==7.1.1
 customtkinter==6.0.0
 winshell; sys_platform == "win32"
 pypiwin32; sys_platform == "win32"
